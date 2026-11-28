@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Virtual environment
+env/
+
+# Local data and vector store
+data/
+vectorstore/
+
+# Caches
+__pycache__/
+.pytest_cache/
