@@ -107,7 +107,7 @@ def render_sidebar() -> bool:
             st.session_state.pipeline = None
 
         for name, value in config.describe_settings().items():
-            st.caption(f"**{name}: ** {value}")
+            st.caption(f"**{name}:** {value}")
 
         # Shows "cross-encoder (...)" normally, or tells you the simple
         # keyword fallback is active because PyTorch could not be loaded.
@@ -143,7 +143,7 @@ def render_document_management() ->None:
     if index_exists():
         summary=index_summary()
         st.success(
-            f"Index ready: {summary['children']} child chunks"
+            f"Index ready: {summary['children']} child chunks "
             f"from {len(summary['files'])} file(s)."
         )
         with st.expander("Indexed files"):

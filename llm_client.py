@@ -35,7 +35,7 @@ def get_embedding_model() -> GoogleGenerativeAIEmbeddings:
     "search by meaning" possible.
 
     Returns:
-        A configured LangChain GeminiEmbeddings model.
+        A configured LangChain GoogleGenerativeAIEmbeddings model.
 
     Raises:
         ValueError: If GEMINI_API_KEY is missing.

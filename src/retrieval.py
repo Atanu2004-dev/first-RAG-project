@@ -13,7 +13,7 @@ exactly what the pipeline does, in order.
 
 import logging
 from typing import Dict, List
-
+import re  
 from langchain_community.retrievers import BM25Retriever
 from langchain_core.documents import Document
 from langchain_core.output_parsers import StrOutputParser
@@ -89,7 +89,7 @@ def generate_query_variants(question: str, history: str = "") -> List[str]:
             }
         )
         for line in response.split("\n"):
-            cleaned = line.strip(" -*0123456789.").strip()
+            cleaned = re.sub(r"^\s*(?:[-*•]|\d+[.)])\s*", "", line).strip()
             if cleaned and cleaned.lower() != question.lower():
                 queries.append(cleaned)
     except Exception as error:
