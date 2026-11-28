@@ -279,7 +279,8 @@ def build_index(documents: List[Document]) -> Dict[str, int]:
     parents, children = split_documents(documents)
 
     # Wipe the old index first so a rebuild cannot leave stale vectors behind.
-    clear_index()
+    if config.VECTOR_DB == "pinecone":
+        clear_index()
 
     create_vector_store(children)
     save_doc_store(parents, children)
