@@ -1,0 +1,152 @@
+[
+  {
+    "question": "How many days of annual leave do employees get?",
+    "Vector only": 2,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 2
+  },
+  {
+    "question": "Can I move unused holidays to next year?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "How much paid time off is there for illness?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "How long can a new parent who is the main caregiver stay home?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "What are the core working hours?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "How often can engineers work from home each week?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "How much money can I spend on courses and conferences?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "What allowance do I get for a desk and chair?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "When are performance reviews held?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 0
+  },
+  {
+    "question": "What is the deadline for submitting an expense claim this month?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "How much does the Starter plan cost?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "What is the monthly price of the Growth tier?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "What happens when a pipeline run fails?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "How many connectors does NovaCloud 4.2 include?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "What is the maximum number of steps in a pipeline?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "What is the REST API rate limit?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "How long is the free trial?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 2,
+    "Full pipeline": 1
+  },
+  {
+    "question": "For how long are pipeline metrics kept?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 2,
+    "Full pipeline": 2
+  },
+  {
+    "question": "When will API v1 be switched off?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "What is the minimum password length?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "Can I use text message codes for two-factor login?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "How is stored customer data encrypted?",
+    "Vector only": 2,
+    "Hybrid (vector + BM25)": 2,
+    "Full pipeline": 1
+  },
+  {
+    "question": "How quickly must a suspected security incident be reported?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "Which audit report and ISO certification does TechNova hold?",
+    "Vector only": 1,
+    "Hybrid (vector + BM25)": 1,
+    "Full pipeline": 1
+  },
+  {
+    "question": "How soon are accounts disabled after someone leaves?",
+    "Vector only": 2,
+    "Hybrid (vector + BM25)": 2,
+    "Full pipeline": 1
+  }
+]

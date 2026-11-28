@@ -1,0 +1,102 @@
+[
+  {
+    "question": "How many days of annual leave do employees get?",
+    "expected": "24 days of paid annual leave"
+  },
+  {
+    "question": "Can I move unused holidays to next year?",
+    "expected": "Up to five unused leave days"
+  },
+  {
+    "question": "How much paid time off is there for illness?",
+    "expected": "up to 10 days of paid sick leave"
+  },
+  {
+    "question": "How long can a new parent who is the main caregiver stay home?",
+    "expected": "16 weeks of fully paid parental leave"
+  },
+  {
+    "question": "What are the core working hours?",
+    "expected": "core hours of 10:00 to 16:00"
+  },
+  {
+    "question": "How often can engineers work from home each week?",
+    "expected": "up to four days per week"
+  },
+  {
+    "question": "How much money can I spend on courses and conferences?",
+    "expected": "learning budget of 1500 USD"
+  },
+  {
+    "question": "What allowance do I get for a desk and chair?",
+    "expected": "home office allowance of 600 USD"
+  },
+  {
+    "question": "When are performance reviews held?",
+    "expected": "March and September"
+  },
+  {
+    "question": "What is the deadline for submitting an expense claim this month?",
+    "expected": "before the 25th"
+  },
+  {
+    "question": "How much does the Starter plan cost?",
+    "expected": "Starter costs 99 USD"
+  },
+  {
+    "question": "What is the monthly price of the Growth tier?",
+    "expected": "Growth costs 499 USD"
+  },
+  {
+    "question": "What happens when a pipeline run fails?",
+    "expected": "retried three times"
+  },
+  {
+    "question": "How many connectors does NovaCloud 4.2 include?",
+    "expected": "68 connectors"
+  },
+  {
+    "question": "What is the maximum number of steps in a pipeline?",
+    "expected": "up to 150 steps"
+  },
+  {
+    "question": "What is the REST API rate limit?",
+    "expected": "600 requests per minute"
+  },
+  {
+    "question": "How long is the free trial?",
+    "expected": "Free trials last 14 days"
+  },
+  {
+    "question": "For how long are pipeline metrics kept?",
+    "expected": "retained for 13 months"
+  },
+  {
+    "question": "When will API v1 be switched off?",
+    "expected": "31 December 2024"
+  },
+  {
+    "question": "What is the minimum password length?",
+    "expected": "at least 14 characters"
+  },
+  {
+    "question": "Can I use text message codes for two-factor login?",
+    "expected": "SMS codes are not accepted"
+  },
+  {
+    "question": "How is stored customer data encrypted?",
+    "expected": "AES-256"
+  },
+  {
+    "question": "How quickly must a suspected security incident be reported?",
+    "expected": "within one hour"
+  },
+  {
+    "question": "Which audit report and ISO certification does TechNova hold?",
+    "expected": "SOC 2 Type II"
+  },
+  {
+    "question": "How soon are accounts disabled after someone leaves?",
+    "expected": "disabled within two hours"
+  }
+]

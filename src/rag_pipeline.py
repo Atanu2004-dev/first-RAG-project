@@ -150,6 +150,8 @@ def answer_question(
     # complete paragraphs instead of 400-character fragments.
     candidate_parents = recover_parents(candidate_children, pipeline["parent_lookup"])
 
+
+    search_query = queries[1] if history_text and len(queries) > 1 else question
     # Step 4: the cross-encoder re-reads each candidate together with the
     # original question and puts the genuinely useful ones on top.
     reranked = rerank_documents(question, candidate_parents)
