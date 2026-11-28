@@ -18,7 +18,7 @@ logging.basicConfig(level=logging.WARNING, format="%(levelname)s %(name)s: %(mes
 
 logging.getLogger("src").setLevel(logging.INFO)
 
-st.set_page_config(page_title="Adavanced RAG Assistant", page_icon="📚", layout="wide")
+st.set_page_config(page_title="Advanced RAG Assistant", page_icon="📚", layout="wide")
 
 def init_session_state() -> None:
     """
@@ -180,7 +180,7 @@ def run_build() -> None:
     """
     Rebuild the whole index from everything in `data/documents`.
 
-    Shows a spinner while OpenAI embeds the chunks, because this is the one
+    Shows a spinner while gemini embeds the chunks, because this is the one
     step that can take a while (and costs a few cents).
     """
     try:
@@ -301,7 +301,7 @@ def main() -> None:
     """
     init_session_state()
 
-    st.title("📚 Advances RAG Assistant")
+    st.title("📚 Advanced RAG Assistant")
     st.caption(
         "Hybrid retrieval · Multi-query · Parent-child chunks · "
         "Cross-encoder reranking · Context refinement"

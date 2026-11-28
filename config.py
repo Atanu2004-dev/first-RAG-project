@@ -51,7 +51,7 @@ LLM_TEMPERATURE=0.0
 VECTOR_DB=os.getenv("VECTOR_DB","faiss").strip().lower()
 PINECONE_API_KEY=os.getenv("PINECONE_API_KEY","")
 PINECONE_INDEX_NAME=os.getenv("PINECONE_INDEX_NAME","")
-PINECONE_NAMESPACE=os.getenv("GEMINI_API_KEY","defalue")
+PINECONE_NAMESPACE=os.getenv("PINECONE_NAMESPACE","defalue")
 
 
 #chunking
@@ -62,13 +62,13 @@ CHILD_CHUNK_OVERLAP=_get_int("CHILD_CHUNK_OVERLAP", 60)
 
 
 #retrieval pipeline
-NUM_QUERY_VARIANTS=_get_int("NUM_QUERY_VARIENTS", 3)
+NUM_QUERY_VARIANTS = _get_int("NUM_QUERY_VARIANTS", 3)
 
 VECTOR_TOP_K=_get_int("VECTOR_TOP_K", 6)#SEMANTIC
 
 BM25_TOP_K=_get_int("BM25_TOP_K", 6)#KEYWORDS
 
-HYBRID_TOP_K=_get_int("BM25_TOP_K", 10)#how many fussed candidate survived to the reranking step
+HYBRID_TOP_K = _get_int("HYBRID_TOP_K", 10)#how many fussed candidate survived to the reranking step
 
 RERANK_TOP_K=_get_int("RERANK_TOP_K", 4)#how many documents the cross-encoder that would keep after reordering them 
 
@@ -77,9 +77,9 @@ MIN_RERANK_SCORE=float(os.getenv("MIN_RERANK_SCORE", "-4.0"))
 
 MAX_CONTEXT_CHARS=_get_int("MAX_CONTEXT_CHARS", 8000)#this is rough limit of how much much text should be send to the llm
 
-RERANKER=_get_int("RERANKER","cross-encoder").strip().lower()#which reranker to use
+RERANKER = os.getenv("RERANKER", "cross-encoder").strip().lower()#which reranker to use
 
-CROSS_ENCODER_MODEL=_get_int("CROSS_ENCODER_MODEL", "cross-encoder/ms-marco-MiniLM-L-6-v2")
+CROSS_ENCODER_MODEL = os.getenv("CROSS_ENCODER_MODEL", "cross-encoder/ms-marco-MiniLM-L-6-v2")
 
 MEMORY_WINDOW =_get_int("MEMORY_WINDOW", 4)
  
@@ -89,7 +89,7 @@ def check_gemini_key() -> None:
             "GEMINI_API_KEY is not set."
         )
 
-def chech_pinecone_config() -> None:
+def check_pinecone_config() -> None:
     if not PINECONE_API_KEY:
         raise ValueError(
             "VECTOR_DB =pinecone  but PINECONE_API is empty."

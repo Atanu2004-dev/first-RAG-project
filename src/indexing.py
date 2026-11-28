@@ -144,7 +144,7 @@ def create_vector_store(children: List[Document]) -> VectorStore:
     embeddings = get_embedding_model()
 
     if config.VECTOR_DB == "faiss":
-        # from_documents() calls the OpenAI embedding API for every chunk and
+        # from_documents() calls the Gemini embedding API for every chunk and
         # stores the resulting vectors in memory; save_local() writes them to
         # vectorstore/faiss/ so we do not pay to embed them again.
         store = _faiss_class().from_documents(children, embeddings)
@@ -297,7 +297,7 @@ def update_index(documents: List[Document]) -> Dict[str, int]:
 
     This is what happens when a learner uploads one extra PDF: we only split
     and embed the new file instead of re-embedding the whole library, which
-    saves both time and OpenAI credits.
+    saves both time and Gemini credits.
 
     Args:
         documents: Newly loaded documents to add.

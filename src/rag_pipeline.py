@@ -7,7 +7,7 @@ The Advanced RAG pipeline: every step, in order, in one readable file.
         -> parent context recovery     (src/retrieval.py)
         -> cross-encoder reranking     (src/reranking.py)
         -> context refinement          (src/refinement.py)
-        -> OpenAI answer + sources     (this file)
+        -> Gemini answer + sources     (this file)
 
 Each step lives in its own module so you can read it on its own, and
 `answer_question()` below glues them together so you can see the whole
@@ -181,7 +181,7 @@ def generate_answer(
     memory: InMemoryChatMessageHistory,
 ) -> str:
     """
-    Ask the OpenAI chat model to answer the question from the given context.
+    Ask the Gemini chat model to answer the question from the given context.
 
     Separating this from the retrieval steps makes the pipeline easier to
     follow, and lets you experiment with the prompt without touching
@@ -210,7 +210,7 @@ def generate_answer(
     except Exception as error:
         logger.error("Answer generation failed: %s", error)
         return (
-            "Sorry, the OpenAI request failed. Check your API key, your "
+            "Sorry, the Gemini request failed. Check your API key, your "
             f"internet connection and your usage limits.\n\nDetails: {error}"
         )
 
