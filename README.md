@@ -126,3 +126,18 @@ python -m pytest
 ## Author
 
 [Atanu2004-dev](https://github.com/Atanu2004-dev)
+
+
+## Evaluation
+
+Retrieval was tested on 25 questions over the sample documents (10 parent chunks).
+
+| Method | Hit Rate@1 | Hit Rate@4 | MRR@4 | Avg time (s) |
+|---|---|---|---|---|
+| Vector only | 88.0% | 100.0% | 0.940 | 0.99 |
+| Hybrid (vector + BM25) | 84.0% | 100.0% | 0.920 | 0.65 |
+| Full pipeline | 88.0% | 96.0% | 0.920 | 10.99 |
+
+On this small test set, the full pipeline did not improve on vector search and was much slower. A larger and harder test set is needed to compare the methods properly.
+
+Run it with `python scripts/evaluate.py`.

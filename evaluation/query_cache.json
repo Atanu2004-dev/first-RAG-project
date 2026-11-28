@@ -1,0 +1,227 @@
+{
+  "gemini-3.5-flash|How many days of annual leave do employees get?": {
+    "queries": [
+      "How many days of annual leave do employees get?",
+      "What is the annual paid time off allowance for staff?",
+      "How much vacation entitlement do workers receive per year?",
+      "What is the yearly holiday allowance policy for employees?"
+    ],
+    "seconds": 4.636370799969882
+  },
+  "gemini-3.5-flash|Can I move unused holidays to next year?": {
+    "queries": [
+      "Can I move unused holidays to next year?",
+      "Is it possible to carry over unused annual leave into the next year?",
+      "Can I roll over remaining vacation days to the following year?",
+      "What is the policy on transferring unused paid time off to next year?"
+    ],
+    "seconds": 3.732519199838862
+  },
+  "gemini-3.5-flash|How much paid time off is there for illness?": {
+    "queries": [
+      "How much paid time off is there for illness?",
+      "How many paid sick days are employees entitled to?",
+      "What is the annual allotment for paid sick leave?",
+      "Paid time off allowance for sick leave policy"
+    ],
+    "seconds": 3.6743470998480916
+  },
+  "gemini-3.5-flash|How long can a new parent who is the main caregiver stay home?": {
+    "queries": [
+      "How long can a new parent who is the main caregiver stay home?",
+      "What is the maximum parental leave duration for a primary caregiver?",
+      "How many weeks of leave can a primary caregiver take after having a child?",
+      "Primary caregiver parental leave policy length and entitlement"
+    ],
+    "seconds": 1.8299275999888778
+  },
+  "gemini-3.5-flash|What are the core working hours?": {
+    "queries": [
+      "What are the core working hours?",
+      "What are the mandatory working hours for employees?",
+      "Which hours are considered standard required work time?",
+      "What is the policy regarding core hours of operation?"
+    ],
+    "seconds": 2.29404339985922
+  },
+  "gemini-3.5-flash|How often can engineers work from home each week?": {
+    "queries": [
+      "How often can engineers work from home each week?",
+      "How many days a week can engineering staff work remotely?",
+      "What is the weekly work from home limit for engineers?",
+      "What is the policy on telecommuting frequency per week for the engineering team?"
+    ],
+    "seconds": 3.6973077999427915
+  },
+  "gemini-3.5-flash|How much money can I spend on courses and conferences?": {
+    "queries": [
+      "How much money can I spend on courses and conferences?",
+      "What is the maximum annual budget for professional development and training?",
+      "What is the employee limit for course and conference reimbursement?",
+      "How much is the education and conference stipend per employee?"
+    ],
+    "seconds": 2.252683100057766
+  },
+  "gemini-3.5-flash|What allowance do I get for a desk and chair?": {
+    "queries": [
+      "What allowance do I get for a desk and chair?",
+      "How much is the home office furniture stipend for a desk and chair?",
+      "What is the reimbursement limit for purchasing a desk and chair?",
+      "What budget is provided for buying remote work office furniture?"
+    ],
+    "seconds": 4.903754799859598
+  },
+  "gemini-3.5-flash|When are performance reviews held?": {
+    "queries": [
+      "When are performance reviews held?",
+      "What is the schedule for employee performance evaluations?",
+      "What time of year do performance reviews take place?",
+      "How often are performance reviews conducted?"
+    ],
+    "seconds": 13.1320669001434
+  },
+  "gemini-3.5-flash|What is the deadline for submitting an expense claim this month?": {
+    "queries": [
+      "What is the deadline for submitting an expense claim this month?",
+      "When is the last day to file an expense report for the current month?",
+      "Monthly expense claim submission cut-off date",
+      "What is the due date for expense reimbursement requests this month?"
+    ],
+    "seconds": 2.5436658000107855
+  },
+  "gemini-3.5-flash|How much does the Starter plan cost?": {
+    "queries": [
+      "How much does the Starter plan cost?",
+      "What is the price of the Starter plan?",
+      "Starter plan subscription rates and pricing",
+      "How much is the Starter package fee?"
+    ],
+    "seconds": 8.126363899791613
+  },
+  "gemini-3.5-flash|What is the monthly price of the Growth tier?": {
+    "queries": [
+      "What is the monthly price of the Growth tier?",
+      "How much does the Growth plan cost per month?",
+      "What is the monthly subscription fee for the Growth tier?",
+      "Monthly rate for the Growth package"
+    ],
+    "seconds": 5.96113929990679
+  },
+  "gemini-3.5-flash|What happens when a pipeline run fails?": {
+    "queries": [
+      "What happens when a pipeline run fails?",
+      "How does the system handle a failed pipeline execution?",
+      "What is the default behavior when a pipeline run fails?",
+      "What process occurs after a pipeline failure?"
+    ],
+    "seconds": 16.703227600082755
+  },
+  "gemini-3.5-flash|How many connectors does NovaCloud 4.2 include?": {
+    "queries": [
+      "How many connectors does NovaCloud 4.2 include?",
+      "What is the total number of connectors supported by NovaCloud 4.2?",
+      "How many built-in connectors are provided in NovaCloud version 4.2?",
+      "NovaCloud 4.2 total connector count"
+    ],
+    "seconds": 60.92308109998703
+  },
+  "gemini-3.5-flash|What is the maximum number of steps in a pipeline?": {
+    "queries": [
+      "What is the maximum number of steps in a pipeline?",
+      "How many steps can be included in a single pipeline at most?",
+      "What is the limit on the number of steps a pipeline can have?",
+      "What is the maximum step count allowed per pipeline?"
+    ],
+    "seconds": 4.894432900007814
+  },
+  "gemini-3.5-flash|What is the REST API rate limit?": {
+    "queries": [
+      "What is the REST API rate limit?",
+      "What are the RESTful API throttling and usage limits?",
+      "How many requests per minute are allowed on the REST API?",
+      "What is the maximum request limit for the REST API?"
+    ],
+    "seconds": 3.0497937998734415
+  },
+  "gemini-3.5-flash|How long is the free trial?": {
+    "queries": [
+      "How long is the free trial?",
+      "What is the duration of the free trial?",
+      "How many days does the free trial last?",
+      "What is the length of the free trial period?"
+    ],
+    "seconds": 2.979259500047192
+  },
+  "gemini-3.5-flash|For how long are pipeline metrics kept?": {
+    "queries": [
+      "For how long are pipeline metrics kept?",
+      "What is the retention policy for pipeline metrics?",
+      "How long does the system store pipeline execution metrics?",
+      "Pipeline metrics data retention period duration"
+    ],
+    "seconds": 3.2317719999700785
+  },
+  "gemini-3.5-flash|When will API v1 be switched off?": {
+    "queries": [
+      "When will API v1 be switched off?",
+      "API v1 deprecation date and sunset timeline",
+      "When is API version 1 being shut down or retired?",
+      "API v1 end of life and deactivation date"
+    ],
+    "seconds": 3.3099642999004573
+  },
+  "gemini-3.5-flash|What is the minimum password length?": {
+    "queries": [
+      "What is the minimum password length?",
+      "How many characters long does a password need to be at minimum?",
+      "Minimum required length for a password",
+      "What is the shortest acceptable password character count?"
+    ],
+    "seconds": 2.816640099976212
+  },
+  "gemini-3.5-flash|Can I use text message codes for two-factor login?": {
+    "queries": [
+      "Can I use text message codes for two-factor login?",
+      "Is SMS verification supported for two-factor authentication?",
+      "Can I receive 2FA security codes via text message?",
+      "Is SMS text message allowed for two-step verification login?"
+    ],
+    "seconds": 2.359364900039509
+  },
+  "gemini-3.5-flash|How is stored customer data encrypted?": {
+    "queries": [
+      "How is stored customer data encrypted?",
+      "What encryption standards are used for customer data at rest?",
+      "How is saved user information encrypted in storage?",
+      "What methods are used to encrypt stored client data?"
+    ],
+    "seconds": 3.7471056000795215
+  },
+  "gemini-3.5-flash|How quickly must a suspected security incident be reported?": {
+    "queries": [
+      "How quickly must a suspected security incident be reported?",
+      "What is the required timeframe for reporting a potential security breach?",
+      "How soon must a suspected cybersecurity incident be escalated?",
+      "What is the reporting deadline for a suspected data breach?"
+    ],
+    "seconds": 3.722919200081378
+  },
+  "gemini-3.5-flash|Which audit report and ISO certification does TechNova hold?": {
+    "queries": [
+      "Which audit report and ISO certification does TechNova hold?",
+      "What ISO certifications and audit reports does TechNova have?",
+      "TechNova ISO certificates and compliance audit report details",
+      "Which security audit reports and ISO standards is TechNova certified for?"
+    ],
+    "seconds": 2.4807794999796897
+  },
+  "gemini-3.5-flash|How soon are accounts disabled after someone leaves?": {
+    "queries": [
+      "How soon are accounts disabled after someone leaves?",
+      "What is the timeline for deactivating user accounts after an employee departs?",
+      "How long does it take to revoke system access following an employee termination?",
+      "What is the account deactivation policy schedule for offboarded staff?"
+    ],
+    "seconds": 3.6083414999302477
+  }
+}

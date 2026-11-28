@@ -22,6 +22,9 @@ from src.reranking import rerank_documents, reranker_status
 from src.retrieval import generate_query_variants, hybrid_retrieve, recover_parents
 
 TOP_K = 4
+CACHE_PATH = ROOT / "evaluation" / "query_cache.json"
+# LLM time saved by the cache, added back so the latency figure stays fair.
+cached_seconds = 0.0
 
 
 class WarningCounter(logging.Handler):
@@ -47,8 +50,26 @@ def hybrid(question, pipeline):
     return recover_parents(children, pipeline["parent_lookup"])[:TOP_K]
 
 
-def full_pipeline(question, pipeline):
+def get_variants(question):
+    """Reuse earlier query variants, so each question costs only one LLM call."""
+    global cached_seconds
+    cache = {}
+    if CACHE_PATH.exists():
+        cache = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
+    key = f"{config.GEMINI_CHAT_MODEL}|{question}"
+    if key in cache:
+        cached_seconds += cache[key]["seconds"]
+        return cache[key]["queries"]
+    start = time.perf_counter()
     queries = generate_query_variants(question)
+    if len(queries) > 1:  # never cache a failed call
+        cache[key] = {"queries": queries, "seconds": time.perf_counter() - start}
+        CACHE_PATH.write_text(json.dumps(cache, indent=2), encoding="utf-8")
+    return queries
+
+
+def full_pipeline(question, pipeline):
+    queries = get_variants(question)
     children = hybrid_retrieve(
         queries, pipeline["vector_store"], pipeline["keyword_retriever"]
     )
@@ -70,6 +91,7 @@ def find_rank(documents, expected):
 
 
 def main():
+    global cached_seconds
     parser = argparse.ArgumentParser()
     parser.add_argument("--delay", type=float, default=5.0,
                         help="Seconds to wait between questions (API rate limits).")
@@ -97,9 +119,10 @@ def main():
         print(f"[{number}/{len(questions)}] {item['question']}")
         row = {"question": item["question"]}
         for name, retrieve in methods.items():
+            cached_seconds = 0.0
             start = time.perf_counter()
             documents = retrieve(item["question"], pipeline)
-            seconds[name] += time.perf_counter() - start
+            seconds[name] += time.perf_counter() - start + cached_seconds
             rank = find_rank(documents, item["expected"])
             ranks[name].append(rank)
             row[name] = rank
